@@ -1,4 +1,3 @@
-
 -- Find the Total Sales
 SELECT 
     SUM(sales_amount) AS total_sales
