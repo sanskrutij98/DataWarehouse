@@ -1,4 +1,4 @@
--- Find the youngest and oldest customer based on birthdate
+--Find the youngest and oldest customer based on birthdate
 SELECT 
     MIN(birthdate) AS oldest_birtdate,
     DATEDIFF(YEAR, MIN(birthdate), GETDATE()) AS age,
