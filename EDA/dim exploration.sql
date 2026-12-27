@@ -1,5 +1,3 @@
---Distinct(dimension)
-
 --list of unique countries from which customers originate
 SELECT DISTINCT
     country
