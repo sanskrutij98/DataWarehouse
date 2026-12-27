@@ -1,5 +1,3 @@
---DATE(Dimension). MIN/MAX
-
 -- Find the youngest and oldest customer based on birthdate
 SELECT 
     MIN(birthdate) AS oldest_birtdate,
