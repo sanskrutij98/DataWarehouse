@@ -1,5 +1,3 @@
---AGGREGATE(measure) BY Dimnesion
-
 -- Find total customers by gender
 SELECT
     gender,
