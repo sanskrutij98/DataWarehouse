@@ -1,4 +1,3 @@
---Aggreate(measures)
 
 -- Find the Total Sales
 SELECT 
