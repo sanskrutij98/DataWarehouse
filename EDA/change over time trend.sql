@@ -1,4 +1,5 @@
---AGGREgate(measure) BY DATE Dimension
+-- Analyse sales performance over time
+-- Quick Date Functions
 
 SELECT
     YEAR(order_date) AS order_year,
